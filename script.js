@@ -3,7 +3,6 @@
    PORTFOLIO JAVASCRIPT
 ========================================================= */
 
-
 /* ================= ELEMENTS ================= */
 
 const header = document.getElementById("header");
